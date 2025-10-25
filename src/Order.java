@@ -30,7 +30,7 @@ public class Order {
             if (product1 == null) {
                 if (product2 != null) return false;
             } else {
-                if (product1.equals(product2)) return true;
+                if (!product1.equals(product2)) return false;
             }
         }
         return true;
